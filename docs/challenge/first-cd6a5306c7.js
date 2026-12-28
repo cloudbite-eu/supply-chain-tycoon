@@ -1,0 +1,1 @@
+(function(){var e=document.getElementById("web");e.addEventListener("click",function(a){var t=a.target.closest?a.target.closest("[data-web]"):null;if(!(!t||e.classList.contains("ready"))){e.dataset.wish=t.dataset.web;var s=t.querySelector("span");s&&(s.textContent="one moment, the game is on its way"),t.classList.add("wait")}})})();

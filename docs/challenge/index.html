@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src data: blob:; worker-src 'self' blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>The challenge of the week · Supply Chain Tycoon</title>
+<meta name="description" content="Four weeks from the history of shipping. Everybody gets the same small company and the same orders, and has three tries. Play it here, in the browser.">
+<link rel="canonical" href="https://cloudbite-eu.github.io/supply-chain-tycoon/challenge/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Supply Chain Tycoon">
+<meta property="og:title" content="Four weeks from the history of shipping. Can you beat 100 points?">
+<meta property="og:description" content="A new challenge every Monday: the same small company, the same orders and three tries for everybody. In the browser, with nothing to install.">
+<meta property="og:url" content="https://cloudbite-eu.github.io/supply-chain-tycoon/challenge/">
+<meta property="og:image" content="https://cloudbite-eu.github.io/supply-chain-tycoon/challenge/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#13253a">
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="game-5e22e822ac.css">
+</head>
+<body class="onstart">
+<div id="web">
+  <header class="wb-top"><a href="../"><img src="../icon.png" alt="" width="32" height="32">Supply Chain Tycoon</a><a class="wb-full" href="https://apps.apple.com/app/id6829725511" target="_blank" rel="noopener">The full game<span> for iPhone and iPad</span></a></header>
+  <main>
+    <section class="wb-main">
+      <p class="wb-eye">The challenge of the week<span id="wbLeft"></span></p>
+      <h1 id="wbT">Four weeks from the history of shipping</h1>
+      <p class="wb-f"><b id="wbW"></b> <span id="wbF">A small company, nine customers, and more orders than your money can carry.</span></p>
+      <p class="wb-r" id="wbR">Everybody who plays this week gets the same orders on the same days.</p>
+      <p>You take over a small trader in batteries for electric cars: nine customers, goods on the shelf, two ships at sea. Every post brings more orders than your money can carry. Which do you take, and where do the goods come from?</p>
+      <div class="wb-go" id="wbGo"><button type="button" class="wb-b pri" data-web="play:1"><b>Play relaxed</b><span>you choose orders 4 times, about 5 minutes</span></button><button type="button" class="wb-b sec" data-web="play:0"><b>Play hands-on</b><span>for whoever knows the trade or likes strategy games: 8 times, about 10 minutes</span></button></div>
+      <p class="wb-n" id="wbNote">Three tries, the best one counts. Nothing to install and no account.</p>
+      <noscript><p class="wb-r">The game needs JavaScript, and it is switched off in this browser.</p></noscript>
+    </section>
+    <section class="wb-side">
+      <img class="wb-pic" src="cover-wide.webp" width="1200" height="750" alt="The game in a browser: a map of central Europe with the company, its customers and two rivals, and beside it the orders of the day.">
+      <div class="wb-tab"><h2>The table of these four weeks</h2><div id="wbTab"><p class="wb-n">Ada and the three rivals are playing them now.</p></div><p class="wb-n">100 points are the best that Ada, the assistant in the game, has made of them. Everybody who plays gets the same orders, so your points can be compared with hers and with your friends'.</p></div>
+    </section>
+    <section class="wb-whole">
+      <h2>The whole game is longer than four weeks</h2>
+      <p>You found a company of your own and run it for years, at today's real freight rates, against three rivals who want first place. Free for iPhone and iPad, without ads and without anything to buy.</p>
+      <a class="wb-b sec" href="https://apps.apple.com/app/id6829725511" target="_blank" rel="noopener"><b>See it in the App Store</b></a>
+    </section>
+  </main>
+  <footer><details><summary>Privacy</summary><p>This page sets no cookies, counts nobody and sends nothing about you. Your tries, your name on a result and your friends' codes stay in this browser's own storage, and go when you clear it. GitHub, which hosts the page, receives your IP address in order to deliver it, as any web host does.</p></details><p><a href="../support.html">Support</a> <a href="licences.txt">Licences</a> <span>© 2026 Lukasz Abramowicz</span></p></footer>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-pause" viewBox="0 0 24 24"><g fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></g></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l10-6.5z"/></symbol>
+    <symbol id="i-ff" viewBox="0 0 24 24"><path fill="currentColor" d="M3.5 6v12l8-6zM12.5 6v12l8-6z"/></symbol>
+    <symbol id="i-fff" viewBox="0 0 24 24"><path fill="currentColor" d="M1.5 7v10l6-5zM8.5 7v10l6-5zM15.5 7v10l6-5z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="12" cy="5.5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="18.5" r="1.8"/></g></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linejoin="miter"><path fill="currentColor" fill-opacity=".3" d="M3 6.5l5.5-2.5v13.5L3 20zM15.5 6.5L21 4v13.5L15.5 20z"/><path fill="currentColor" d="M8.5 4l7 2.5V20l-7-2.5z"/></g></symbol>
+    <symbol id="i-sop" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2"><rect x="3.5" y="13" width="7" height="7" fill="currentColor" fill-opacity=".3"/><rect x="13.5" y="13" width="7" height="7" fill="currentColor" fill-opacity=".3"/><rect x="8.5" y="4" width="7" height="7" fill="currentColor"/></g></symbol>
+    <symbol id="i-log" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linejoin="miter"><path fill="currentColor" d="M2.5 15h19L19 20.5H5z"/><rect x="6" y="8.5" width="5" height="6.5" fill="currentColor" fill-opacity=".3"/><rect x="11" y="10.5" width="5" height="4.5" fill="currentColor" fill-opacity=".3"/><path fill="none" d="M14 4v6.5"/></g></symbol>
+    <symbol id="i-fin" viewBox="0 0 24 24"><g fill="currentColor"><path fill-opacity=".3" d="M4 20v-4h3.5v4zM10.2 20v-7h3.5v7zM16.5 20V10H20v10z"/><path d="M3 20h18v1.6H3z"/><path d="M14.6 3.6h6v6z"/></g><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="miter" stroke-linecap="square" d="M4.5 13l4.5-4.5 3.5 3 5.2-5.6"/></symbol>
+    <symbol id="i-wh" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linejoin="miter"><path fill="currentColor" fill-opacity=".3" d="M3 20.5v-11l9-5.5 9 5.5v11z"/></g><path fill="currentColor" fill-rule="evenodd" d="M7 20.5v-8.3h10v8.3zM8.7 15.3h6.6V14H8.7zM8.7 18.2h6.6v-1.3H8.7z"/></symbol>
+    <symbol id="i-world" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" fill="none"><circle cx="12" cy="12" r="8.5" fill="currentColor" fill-opacity=".3"/><path d="M3.5 12h17M12 3.5c2.6 2.6 3.6 5.4 3.6 8.5s-1 5.9-3.6 8.5c-2.6-2.6-3.6-5.4-3.6-8.5s1-5.9 3.6-8.5z"/></g></symbol>
+    <symbol id="i-ship" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linejoin="miter"><path fill="currentColor" d="M2.5 14h19L19 19.5H5z"/><path fill="currentColor" fill-opacity=".3" d="M5 14v-3.5h4V14zM9 14V8h4v6zM13 14v-3.5h4V14z"/></g></symbol>
+    <symbol id="i-train" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linejoin="miter"><path fill="currentColor" fill-rule="evenodd" d="M2.5 6.5h8V15h-8zM4.7 8.7h3.6v2.3H4.7z"/><rect x="12.5" y="9" width="9" height="6" fill="currentColor" fill-opacity=".3"/><path fill="none" stroke-linecap="square" d="M2.5 19.5h19"/></g><g fill="currentColor"><rect x="4.4" y="15" width="2.6" height="2.8"/><rect x="14.2" y="15" width="2.6" height="2.8"/><rect x="18" y="15" width="2.6" height="2.8"/></g></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 11.2l-7.6-1.1L10.6 3H8.7l1.6 7.3-5.1.7-1.9-2.5H2l1 4.5-1 4.5h1.3l1.9-2.5 5.1.7L8.7 21h1.9l3.3-7.1 7.6-1.1c.9-.1.9-1.5 0-1.6z"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linejoin="miter"><rect x="2.5" y="6" width="11" height="9.5" fill="currentColor" fill-opacity=".3"/><path fill="currentColor" d="M13.5 9.5h4.2l3.3 3.5v2.5h-7.5z"/></g><g fill="currentColor"><circle cx="6.5" cy="17.6" r="2.3"/><circle cx="17" cy="17.6" r="2.3"/></g></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linejoin="miter"><path fill="currentColor" fill-opacity=".3" d="M3 20.5v-10l5 3v-3l5 3v-3l4.5 2.7v7.3z"/><path fill="currentColor" d="M17.5 20.5V4H21v16.5z"/></g></symbol>
+    <symbol id="i-bd" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path fill="currentColor" fill-opacity=".3" d="M3.5 16.5v-4l2-4.3c.4-.9 1.2-1.4 2.2-1.4h8.6c1 0 1.8.5 2.2 1.4l2 4.3v4z"/><path fill="none" d="M3.5 12.5h17"/></g><g fill="currentColor"><rect x="5" y="16.5" width="3" height="3.2"/><rect x="16" y="16.5" width="3" height="3.2"/><circle cx="7.3" cy="14.6" r="1.3"/><circle cx="16.7" cy="14.6" r="1.3"/></g></symbol>
+    <symbol id="i-inv" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.9" stroke-linejoin="miter"><rect x="4" y="3" width="16" height="18" fill="currentColor" fill-opacity=".3"/><path fill="none" stroke-linecap="round" d="M7.5 10.5c1.1-2.6 2.2-2.6 3.3 0s2.2 2.6 3.3 0 2.2-2.6 3.3 0"/><path fill="none" stroke-linecap="square" d="M8.5 16.5h7"/></g></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.9" stroke-linejoin="miter"><path fill="currentColor" fill-opacity=".3" d="M3.5 8L12 3.5 20.5 8v9L12 21.5 3.5 17z"/><path fill="none" d="M3.5 8L12 12.5 20.5 8M12 12.5v9M7.6 5.8l8.6 4.5v3.6"/></g></symbol>
+    <symbol id="i-bat" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.9" stroke-linejoin="miter"><rect x="6" y="4.5" width="12" height="16.5" fill="currentColor" fill-opacity=".3"/></g><path fill="currentColor" d="M9.5 2h5v2.5h-5zM13.4 7.4l-4 5.8h2.7l-1.4 4.6 4-5.9H12z"/></symbol>
+        <symbol id="i-kit-cell" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.9" stroke-linejoin="miter"><rect x="4" y="7.5" width="4" height="10" rx="2" fill="currentColor" fill-opacity=".3"/><rect x="10" y="7.5" width="4" height="10" rx="2" fill="currentColor" fill-opacity=".3"/><rect x="16" y="7.5" width="4" height="10" rx="2" fill="currentColor" fill-opacity=".3"/></g><path fill="currentColor" d="M2 18.6h20l-1.6 2.9H3.6zM5.2 4.6h1.6v2.2H5.2zM11.2 4.6h1.6v2.2h-1.6zM17.2 4.6h1.6v2.2h-1.6z"/></symbol>
+    <symbol id="i-kit-ctl" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.9" stroke-linejoin="miter"><rect x="6.5" y="6.5" width="11" height="11" fill="currentColor" fill-opacity=".3"/></g><path fill="currentColor" d="M9.6 9.6h4.8v4.8H9.6zM8.3 3.2h1.4v2.6h-1.4zM8.3 18.2h1.4v2.6h-1.4zM3.2 8.3h2.6v1.4H3.2zM18.2 8.3h2.6v1.4h-2.6zM11.3 3.2h1.4v2.6h-1.4zM11.3 18.2h1.4v2.6h-1.4zM3.2 11.3h2.6v1.4H3.2zM18.2 11.3h2.6v1.4h-2.6zM14.3 3.2h1.4v2.6h-1.4zM14.3 18.2h1.4v2.6h-1.4zM3.2 14.3h2.6v1.4H3.2zM18.2 14.3h2.6v1.4h-2.6z"/></symbol>
+    <symbol id="i-mod" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linejoin="miter"><rect x="2.5" y="8" width="19" height="12.5" fill="currentColor" fill-opacity=".3"/></g><path fill="currentColor" d="M5.5 4.8h4v3.2h-4zM14.5 4.8h4v3.2h-4zM6 13.3h12v1.6H6z"/></symbol>
+        <symbol id="i-src-local" viewBox="0 0 24 24"><path fill="currentColor" fill-opacity=".3" d="M5.5 6.5h10v5.4h-10z"/><path fill="currentColor" fill-opacity=".15" d="M5.5 6.5l3-3h10l-3 3z"/><path fill="currentColor" fill-opacity=".45" d="M15.5 6.5l3-3v5.4l-3 3z"/><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="miter"><path d="M5.5 11.9V6.5l3-3h10v5.4l-3 3z"/><path d="M5.5 6.5h10v5.4M15.5 6.5l3-3"/></g><rect x="3.5" y="14" width="17" height="6.5" fill="currentColor" fill-opacity=".3" stroke="currentColor" stroke-width="1.9"/><path fill="currentColor" d="M9.7 6.5h1.6v5.4H9.7zM9.7 6.5l3-3h1.6l-3 3zM1.5 11.9h21v2.1h-21z"/></symbol>
+    <symbol id="i-src-express" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.9" stroke-linejoin="miter"><path d="M8 6.5h9v10H8z" fill="currentColor" fill-opacity=".3"/><path d="M17 9.5h2.7l2.3 3.4v3.6H17z" fill="currentColor" fill-opacity=".3"/></g><path fill="currentColor" d="M1 8h5v1.7H1zM2.5 11.5H6v1.7H2.5zM1 15h5v1.7H1z"/><circle cx="11" cy="18.4" r="2.1" fill="currentColor"/><circle cx="19" cy="18.4" r="2.1" fill="currentColor"/></symbol>
+    <symbol id="i-src-sea" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.9" stroke-linejoin="miter"><path d="M2 12.6h20l-2.6 4.6H4.6z" fill="currentColor" fill-opacity=".3"/></g><path fill="currentColor" d="M4 5.8h3v5.8H4zM8.3 8h3.4v3.6H8.3zM12.4 8h3.4v3.6h-3.4zM16.5 9.3h3.2v2.3h-3.2z"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M1.8 20.6c1.4-1.2 2.8-1.2 4.2 0s2.8 1.2 4.2 0 2.8-1.2 4.2 0 2.8 1.2 4.2 0 2.1-.9 3.4-.4"/></symbol>
+    <symbol id="i-ev" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.9" stroke-linejoin="miter" stroke-linecap="square"><rect x="2.5" y="6.5" width="12" height="11" fill="currentColor" fill-opacity=".3"/><path fill="none" d="M6.5 6.5v11M10.5 6.5v11"/><path fill="currentColor" d="M14.5 10h2.8v4h-2.8z"/><path fill="none" d="M17.3 12h4.2M6 20.5h5"/></g></symbol>
+    <symbol id="i-hp" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.9" stroke-linejoin="miter"><rect x="2.5" y="5" width="19" height="14" fill="currentColor" fill-opacity=".3"/><circle cx="9" cy="12" r="4.2" fill="none"/><path fill="none" d="M9 7.8v8.4M4.8 12h8.4M15.8 9h3.2M15.8 12h3.2M15.8 15h3.2"/></g></symbol>
+    <symbol id="i-league" viewBox="0 0 24 24"><path fill="currentColor" d="M7 3.5h10V9a5 5 0 0 1-10 0zM10.8 13.5h2.4V17h-2.4zM8 17h8v3.5H8z"/><path fill="none" stroke="currentColor" stroke-width="2" d="M7 6H4v1.5A3.5 3.5 0 0 0 7.5 11M17 6h3v1.5a3.5 3.5 0 0 1-3.5 3.5"/></symbol>
+    <symbol id="i-hq" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-linecap="square"><path fill="currentColor" fill-opacity=".3" d="M4.5 20.5V9h8v11.5z"/><path fill="currentColor" d="M12.5 20.5v-8h7v8z"/><path fill="none" d="M2.5 20.5h19M8.5 9V3.5"/></g><path fill="currentColor" d="M8.5 2.6l5 2-5 2zM6.5 11.4h1.7v1.7H6.5zM9 11.4h1.7v1.7H9zM6.5 14.8h1.7v1.7H6.5zM9 14.8h1.7v1.7H9z"/></symbol>
+    <symbol id="i-emp" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-linecap="square"><path fill="currentColor" fill-opacity=".3" d="M5 20.5V12l4-3 4 3v8.5z"/><path fill="currentColor" d="M13 20.5v-11l3.5-3 3.5 3v11z"/><path fill="none" d="M3 20.5h18M16.5 6.5V3"/></g><path fill="currentColor" d="M16.5 2.2l3.4 1.4-3.4 1.4zM8 16.8h2v3.7H8z"/></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linejoin="miter"><path fill="currentColor" fill-opacity=".3" d="M3.5 13.5l2.5-8h12l2.5 8z"/><path fill="currentColor" d="M3.5 13.5h5l1.2 2.5h4.6l1.2-2.5h5v6h-17z"/></g></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linejoin="miter"><path fill="currentColor" fill-opacity=".3" d="M5 13v7.5h14V13z"/><rect x="3.5" y="9" width="17" height="4" fill="currentColor"/><path fill="none" d="M12 9v11.5M12 9c-1.5-3.5-5.5-4-5.5-1.5S10 9 12 9zM12 9c1.5-3.5 5.5-4 5.5-1.5S14 9 12 9z"/></g></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square" d="M12 5.5v13M5.5 12h13"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><circle cx="12" cy="12" r="6.5" fill="currentColor" fill-opacity=".3"/><path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4"/></g><circle cx="12" cy="12" r="2" fill="currentColor"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter" d="M7 14l5-5 5 5"/></symbol>
+    <symbol id="i-ap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="8.4"/><path d="M12 14.4v6M9.8 11.2 4.2 9.6M14.2 11.2l5.6-1.6"/></g><circle cx="12" cy="12" r="2.8" fill="currentColor"/></symbol>
+    <symbol id="i-step" viewBox="0 0 24 24"><path fill="currentColor" d="M5 5.5v13l9-6.5z"/><rect x="16" y="5.5" width="3" height="13" rx=".8" fill="currentColor"/></symbol>
+    <symbol id="i-ceo" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linejoin="miter"><circle cx="12" cy="8" r="4" fill="currentColor" fill-opacity=".3"/><path fill="currentColor" d="M4 20.5c0-4.2 3.4-7 8-7s8 2.8 8 7z"/></g></symbol>
+    <symbol id="i-ops" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linejoin="miter"><rect x="3" y="4" width="8" height="7" fill="currentColor" fill-opacity=".3"/><rect x="13" y="4" width="8" height="7" fill="currentColor"/><rect x="3" y="13" width="8" height="7" fill="currentColor"/><rect x="13" y="13" width="8" height="7" fill="currentColor" fill-opacity=".3"/></g></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linejoin="miter"><rect x="3" y="5" width="18" height="14" fill="currentColor" fill-opacity=".3"/><path fill="currentColor" d="M10 9v6l5-3z"/></g></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter" d="M7 10l5 5 5-5"/></symbol>
+  </defs>
+</svg>
+<div id="app">
+  <header id="top" class="gut">
+    <div class="brand"><div class="brand-mark" aria-hidden="true">SC</div><div class="brand-text" style="min-width:0"><div class="brand-name" id="coName">Supply Chain Tycoon</div><div class="brand-sub" id="coSub">Asia → Europe</div></div></div>
+    <div class="clock"><b id="clkDate">—</b><span id="clkWeek">48 monthly rounds</span></div>
+    <div class="speed" role="group" aria-label="Game speed">
+      <button type="button" data-speed="0" aria-label="Pause" aria-pressed="true"><svg aria-hidden="true"><use href="#i-pause"/></svg></button>
+      <button type="button" data-speed="1" aria-label="Normal speed" aria-pressed="false"><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+      <button type="button" data-speed="3" aria-label="Fast" aria-pressed="false"><svg aria-hidden="true"><use href="#i-ff"/></svg></button>
+      <button type="button" data-speed="8" aria-label="Very fast" aria-pressed="false"><svg aria-hidden="true"><use href="#i-fff"/></svg></button>
+    </div>
+    <button type="button" class="iconbtn fphone" id="fPlay" data-f="play" aria-label="Run"><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+    <button type="button" class="iconbtn fphone" id="fFast" data-f="fast" aria-label="Speed: normal">1×</button>
+    <button type="button" class="iconbtn fonly" id="fStep" data-f="step" aria-label="Run one day" title="Run one day"><svg aria-hidden="true"><use href="#i-step"/></svg></button>
+    <button type="button" class="iconbtn fonly" id="fInbox" data-f="inbox" aria-label="Decisions waiting"><svg aria-hidden="true"><use href="#i-inbox"/></svg></button>
+    <div class="livebar" role="group" aria-label="Your empire">
+      <button type="button" id="inboxBtn" aria-label="Inbox: decisions waiting"><svg aria-hidden="true"><use href="#i-inbox"/></svg><span>Inbox</span></button>
+      <button type="button" id="todayBtn" aria-label="Today: rewards, jobs and the league"><svg aria-hidden="true"><use href="#i-gift"/></svg><span>Today</span></button>
+    </div>
+    <button type="button" class="apbtn" id="apBtn" hidden aria-pressed="false" aria-label="Autopilot: off"><svg aria-hidden="true"><use href="#i-ap"/></svg><span>Autopilot</span><b>Off</b></button>
+    <button type="button" class="iconbtn" id="menuBtn" aria-label="Game menu"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+  </header>
+  <div id="kpis" class="gut"></div>
+  <main id="stage">
+    <div id="mapWrap">
+      <canvas id="map" aria-label="Globe of the supply chain: drag to turn it, scroll or pinch to zoom"></canvas>
+      <button type="button" id="ticker" hidden></button>
+      <button type="button" id="fNet" data-f="view:markets" hidden></button>
+      <div class="mapctl">
+        <div class="grp lw" role="group" aria-label="How close"><button type="button" data-lw="global" aria-pressed="false">Global</button><button type="button" data-lw="regional" aria-pressed="false">Regional</button><button type="button" data-lw="local" aria-pressed="false">Local</button><button type="button" data-lw="cine" aria-label="Cinematic view"><svg aria-hidden="true"><use href="#i-film"/></svg></button></div>
+        <div class="grp cl" role="group" aria-label="Map view">
+          <button type="button" data-view="globe">World</button><button type="button" data-view="world">Routes</button><button type="button" data-view="asia">Asia</button><button type="button" data-view="europe">Europe</button>
+        </div>
+        <div class="grp"><button type="button" data-zoom="1" aria-label="Zoom in">+</button><button type="button" data-zoom="-1" aria-label="Zoom out">−</button></div>
+      </div>
+      <div id="legend" aria-hidden="true">
+        <span><i class="sw-own"></i>Your shipments</span><span><i class="sw-amb"></i>World traffic</span>
+        <span class="lg-mode"><i style="border-color:var(--sea-line)"></i>Sea</span><span class="lg-mode"><i style="border-color:var(--rail-line);border-top-style:dashed"></i>Rail</span><span class="lg-mode"><i style="border-color:var(--air-line);border-top-style:dotted"></i>Air</span><span><i class="sw-haz"></i>Risk zone</span>
+      </div>
+      <div id="pop" hidden></div>
+      <div id="fguide" hidden></div>
+      <button type="button" id="cineExit" class="btn ink" data-lw="cine" hidden>Exit cinematic view</button>
+    </div>
+    <aside id="sheet">
+      <div id="sheetBody">
+        <div class="sheet-grip gut"><h2 id="panelTitle">S&amp;OP</h2><div class="tools"><button type="button" class="collapse" id="sheetSize" aria-label="Expand panel"><svg aria-hidden="true"><use href="#i-expand"/></svg></button><button type="button" class="collapse" id="sheetClose" aria-label="Collapse panel"><svg aria-hidden="true"><use href="#i-chev"/></svg></button></div></div>
+        <div id="subtabs" class="gut" role="tablist" aria-label="Views" hidden></div>
+        <div id="panelScroll" class="gut"></div>
+      </div>
+      <nav id="tabbar" role="tablist" aria-label="Panels">
+        <button type="button" data-nav="world" role="tab" aria-selected="false"><svg aria-hidden="true"><use href="#i-world"/></svg><span class="tbl">World</span></button>
+        <button type="button" data-nav="ops" role="tab" aria-selected="false"><svg aria-hidden="true"><use href="#i-ops"/></svg><span class="tbl">Operations</span></button>
+        <button type="button" data-nav="empire" role="tab" aria-selected="false"><svg aria-hidden="true"><use href="#i-emp"/></svg><span class="tbl">Empire</span></button>
+        <button type="button" data-nav="finance" role="tab" aria-selected="false"><svg aria-hidden="true"><use href="#i-fin"/></svg><span class="tbl">Finance</span></button>
+        <button type="button" data-nav="ceo" role="tab" aria-selected="false"><svg aria-hidden="true"><use href="#i-ceo"/></svg><span class="tbl">CEO</span></button>
+        <button type="button" class="tab-map" data-tab="map" role="tab" aria-selected="true"><svg aria-hidden="true"><use href="#i-map"/></svg><span class="tbl">Map</span></button>
+        <button type="button" data-tab="sop" role="tab" aria-selected="false"><svg aria-hidden="true"><use href="#i-sop"/></svg><span class="tbl">Plan</span></button>
+        <button type="button" data-tab="hq" role="tab" aria-selected="false"><svg aria-hidden="true"><use href="#i-hq"/></svg><span class="tbl">HQ</span></button>
+        <button type="button" data-tab="log" role="tab" aria-selected="false"><svg aria-hidden="true"><use href="#i-log"/></svg><span class="tbl">Ships</span></button>
+        <button type="button" data-tab="wh" role="tab" aria-selected="false"><svg aria-hidden="true"><use href="#i-wh"/></svg><span class="tbl">Depot</span></button>
+        <button type="button" data-tab="fin" role="tab" aria-selected="false"><svg aria-hidden="true"><use href="#i-fin"/></svg><span class="tbl">Money</span></button>
+        <button type="button" data-tab="league" role="tab" aria-selected="false"><svg aria-hidden="true"><use href="#i-league"/></svg><span class="tbl">League</span></button>
+        <button type="button" data-tab="emp" role="tab" aria-selected="false"><svg aria-hidden="true"><use href="#i-emp"/></svg><span class="tbl">Empire</span></button>
+        <button type="button" data-tab="world" role="tab" aria-selected="false"><svg aria-hidden="true"><use href="#i-world"/></svg><span class="tbl">News</span></button>
+      </nav>
+    </aside>
+  </main>
+</div>
+<div id="modal" hidden><div class="mcard gut" id="mcard" role="dialog" aria-modal="true" aria-label="Event"></div></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="start" class="gut" hidden></div>
+
+<script src="first-cd6a5306c7.js"></script>
+<script src="game-9c5138462a.js" defer></script>
+</body>
+</html>
